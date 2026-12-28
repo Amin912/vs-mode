@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in VS Mode doesn't work the way it should
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you see? A picture or a short video helps.
+    validations:
+      required: true
+  - type: input
+    id: fight
+    attributes:
+      label: Which fight?
+      description: Your fighter, the opponent (or both), the arena and your allies
+      placeholder: Karmelita against Lace, in Seth's arena, with the Knight as ally
+  - type: dropdown
+    id: hk
+    attributes:
+      label: Is Hollow Knight installed on the same computer?
+      options:
+        - "Yes, the current version from Steam"
+        - "Yes, version 1.5.68"
+        - "Yes, another version"
+        - "No"
+        - "I don't know"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of VS Mode
+      description: Your mod manager shows it. By hand, it is in the name of the file you downloaded
+      placeholder: 0.26.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      description: Windows, Mac, Linux or Steam Deck, and any other mods you use
+  - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: Drag the file BepInEx/LogOutput.log in here. It contains the folders of your games, so look at it first.
