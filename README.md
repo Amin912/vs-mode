@@ -1,15 +1,7 @@
-# VS Mode: bug reports
+# VS Mode
 
-This page collects bugs and suggestions for **VS Mode**, a versus mode for Hollow Knight: Silksong. The mod itself is on Thunderstore, in the Silksong community.
+A versus mode for Hollow Knight: Silksong, on [Thunderstore](https://thunderstore.io/c/hollow-knight-silksong/p/Amin912/VS_Mode/). This page is for bugs and suggestions.
 
-It is an early version, so reports help a lot.
+[Report a bug](https://github.com/Amin912/vs-mode/issues/new/choose) · [Known bugs](https://github.com/Amin912/vs-mode/issues)
 
-**[Write a report](https://github.com/Amin912/vs-mode/issues/new/choose)** (you need a free GitHub account)
-
-Before you do:
-
-1. Have a look at the [reports that are already there](https://github.com/Amin912/vs-mode/issues). If yours is among them, add a comment instead.
-2. If you use other mods that change Hornet, bosses or the title screen, try once without them.
-3. Take the file `BepInEx/LogOutput.log` before you start the game again. It is written anew every time. It contains the folders of your games, so look at it before you share it.
-
-The code and texts of the mod were written with the help of an AI (Claude), directed and played by a human. It is a fan project and isn't connected to Team Cherry.
+Please attach `BepInEx/LogOutput.log`. It is replaced every time the game starts, so copy it before you play again.
